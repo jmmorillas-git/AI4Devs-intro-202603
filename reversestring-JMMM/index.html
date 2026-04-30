@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverse String</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background: #ffffff;
+            color: #1a1a1a;
+            padding: 48px;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 24px;
+            color: #111;
+        }
+
+        #inputText {
+            width: 100%;
+            max-width: 680px;
+            padding: 14px 16px;
+            font-size: 1rem;
+            border: 1.5px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+            transition: border-color 0.2s;
+            color: #333;
+            background: #fff;
+        }
+
+        #inputText:focus {
+            border-color: #1a73e8;
+        }
+
+        #btnReverse {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 16px;
+            padding: 12px 24px;
+            background: #1a73e8;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        #btnReverse:hover {
+            background: #1558b0;
+        }
+
+        #btnReverse .icon {
+            font-size: 1.1rem;
+        }
+
+        #reversedText {
+            margin-top: 24px;
+            font-size: 1.1rem;
+            color: #222;
+            min-height: 1.5em;
+            word-break: break-all;
+        }
+
+        #btnCopy {
+            display: none;
+            align-items: center;
+            gap: 8px;
+            margin-top: 16px;
+            padding: 12px 24px;
+            background: #5f6368;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        #btnCopy:hover {
+            background: #444;
+        }
+
+        #btnCopy.visible {
+            display: flex;
+        }
+
+        #copyFeedback {
+            margin-top: 8px;
+            font-size: 0.85rem;
+            color: #1a73e8;
+            height: 1.2em;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        #copyFeedback.show {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Reverse String</h1>
+
+    <input type="text" id="inputText" placeholder="Enter text to reverse..." />
+
+    <button id="btnReverse">
+        Reverse <span class="icon">🔄</span>
+    </button>
+
+    <p id="reversedText"></p>
+
+    <button id="btnCopy">
+        Copy <span class="icon">📋</span>
+    </button>
+
+    <p id="copyFeedback">Copied to clipboard!</p>
+
+    <script src="script.js"></script>
+</body>
+</html>

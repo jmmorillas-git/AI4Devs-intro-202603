@@ -1,0 +1,2 @@
+Perfecto, ya tengo todo lo que necesito. La imagen es muy clara en cuanto al estilo (botón azul para Reverse, gris para Copy, fuente sans-serif, layout sencillo).
+¿Me das permiso para generar los dos ficheros index.html y script.js?
